@@ -13,11 +13,11 @@
     * People working on the webpage, may need to ask Nate and Elsa to invite you to join.  You will need to give them your GitHub username and then you’ll receive a link in email.  Click and you're in!
     * Create a repository with the format: [github.com/cu-esiil-edu/MSUDenver-nameOfYourProject2024](github.com/cu-esiil-edu/MSUDenver-nameOfYourProject2024).  See the image below.
 
-<img src = "https://github.com/cu-esiil-edu/MSUDenver/blob/main/img/CreateARepo.jpg?raw=true" width="50%" height="50%">
+<img src = "https://github.com/cu-esiil-edu/MSUDenver/blob/main/img/CreateARepo.jpg?raw=true" width="70%" height="70%">
 
  * In settings > pages select the main branch
 
-<img src = "https://github.com/cu-esiil-edu/MSUDenver/blob/main/img/CreateARepo2.jpg?raw=true" width="50%" height="50%">
+<img src = "https://github.com/cu-esiil-edu/MSUDenver/blob/main/img/CreateARepo2.jpg?raw=true" width="70%" height="70%">
 
  * Finally, save a link to your page in the ReadMe of [github.com/cu-esiil-edu/MSUDenver](github.com/cu-esiil-edu/MSUDenver)
 
@@ -122,11 +122,12 @@
     * On GitHub, create a folder to store images and name it img.  Example: cu-esiil-edu<span style="text-decoration:underline;"> </span>/MSUDenver-DineWaterQuality2023/img
     * Within this folder, create a folder titled .keep.  This will allow the img folder to save.  Commit changes.
 
-<img src = "https://github.com/cu-esiil-edu/MSUDenver/blob/main/img/imagekeep.jpg?raw=true" width="50%" height="50%">
+<img src = "https://github.com/cu-esiil-edu/MSUDenver/blob/main/img/imagekeep.jpg?raw=true" width="70%" height="70%">
 
-    * To add an image, first, save it on your computer.  Then, in GitHub, go to Add file > upload file and add image that is saved on your computer.  Commit changes.
-    * Go back into the image, right click on the image, and select copy image link.  
-    * Paste image on webpage using Markdown.  Example: ![Arsenic](https://github.com/cu-esiil-edu/MSUDenver-DineWaterQuality2023/blob/main/img/ArsenicGraph2.jpg?raw=true "Arsenic Graph")
+
+  * To add an image, first, save it on your computer.  Then, in GitHub, go to Add file > upload file and add image that is saved on your computer.  Commit changes.
+  * Go back into the image, right click on the image, and select copy image link.  
+  * Paste image on webpage using Markdown.  Example: ![Arsenic](https://github.com/cu-esiil-edu/MSUDenver-DineWaterQuality2023/blob/main/img/ArsenicGraph2.jpg?raw=true "Arsenic Graph")
     * For resizing images, you’ll need to use html format. &lt; img src = “image link” alt = “blurb about image” width = “# or % “ height = “# or % “
 6. Adding a link to the code
     * First, you need to save the code into the project repository.
