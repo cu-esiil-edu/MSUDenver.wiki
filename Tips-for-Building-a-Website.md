@@ -12,4 +12,9 @@
     * People working on the webpage, may need to ask Nate and Elsa to invite you to join.  You will need to give them your GitHub username and then you’ll receive a link in email.  Click and you're in!
     * Create a repository with the format: [github.com/cu-esiil-edu/MSUDenver-nameOfYourProject2024](github.com/cu-esiil-edu/MSUDenver-nameOfYourProject2024).
 
+<img src = "https://github.com/cu-esiil-edu/MSUDenver/blob/main/img/CreateARepo.jpg?raw=true">
+
+    * In settings > pages select the main branch
+
+<img src = "https://github.com/cu-esiil-edu/MSUDenver/blob/main/img/CreateARepo2.jpg?raw=true">
 
