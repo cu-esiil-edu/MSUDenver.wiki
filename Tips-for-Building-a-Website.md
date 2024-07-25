@@ -134,7 +134,7 @@
         * If you need to convert the code from Collab to Github, in Google Collab, go to file >save a copy in GitHub>select location of the repository
     * Next, in the repository, click into the codespace you just saved.  Click on the 3 dots on the upper right > copy permalink.
     * On your project page, paste the permalink into Markdown code like this: ![Title](code link “blurb about code”), or you can use html format.
-            * If you want to link to the code with an image, use this Markdown format: [![Title of Image](image link “blurb about image”)](code permalink)
+    * If you want to link to the code with an image, use this Markdown format: [![Title of Image](image link “blurb about image”)](code permalink)
 
 Congrats!  Now you can build your webpage!
 
