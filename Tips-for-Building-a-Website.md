@@ -53,27 +53,21 @@
 
 
             pages.  For this, you will want to look for a page heading that includes “nav” at the top of the page like this:
+ 
+ 
+        		 layout: default
 
 
-        ---
+        		 title: Meet Our Team
 
-
-        layout: default
-
-
-        title: Meet Our Team
-
-
-        nav_order: 2
-
-
-        —
+	
+      			 nav_order: 2
 
 
         The config.yml demo will have the word nav in it,  something like this:
 
 
-        nav_enabled: true
+        	nav_enabled: true
 
 
 
@@ -82,16 +76,17 @@
     			#blog logo
 
 
-                logo: "/assets/images/df_logo.jpg"
+          		logo: "/assets/images/df_logo.jpg"
 
 
-                float_logo: true # true, false (default)
+          		float_logo: true # true, false (default)
+          
+          or:
+          
+				#blog cover
 
 
-            # blog cover
-
-
-                    cover: "/assets/images/cA4aKEIPQrerBnp1yGHv_IMG_9534-3-2.jpg"
+				cover: "/assets/images/cA4aKEIPQrerBnp1yGHv_IMG_9534-3-2.jpg"
 
         * If a site doesn’t have the functionality that you want, don’t pick it.  You likely don’t have time to build it in. 
     * After you pick a theme, in your webpage repository on GitHub, add the theme name to the config.yml.	
