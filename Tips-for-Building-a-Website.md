@@ -127,7 +127,7 @@
 
   * To add an image, first, save it on your computer.  Then, in GitHub, go to Add file > upload file and add image that is saved on your computer.  Commit changes.
   * Go back into the image, right click on the image, and select copy image link.  
-  * Paste image on webpage using Markdown.  Example: ![Arsenic](https://github.com/cu-esiil-edu/MSUDenver-DineWaterQuality2023/blob/main/img/ArsenicGraph2.jpg?raw=true "Arsenic Graph")
+  * Paste image on webpage using Markdown.  Example: ![Image title](image link "image blurb")
     * For resizing images, you’ll need to use html format. &lt; img src = “image link” alt = “blurb about image” width = “# or % “ height = “# or % “
 6. Adding a link to the code
     * First, you need to save the code into the project repository.
